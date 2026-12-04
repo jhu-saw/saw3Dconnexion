@@ -4,6 +4,8 @@
 Each component instance owns one HID device.  If a system needs two USB mice,
 create two `mts3Dconnexion` components with different configuration files.
 
+Licensed under the [MIT License](LICENSE).
+
 The configured interface, for example `MTMR`, provides:
 
 - `measured_cp`: integrated virtual Cartesian pose in the user frame

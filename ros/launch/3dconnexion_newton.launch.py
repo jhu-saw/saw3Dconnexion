@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+
 """Run the 3Dconnexion console with the Newton patient cart."""
 
 from pathlib import Path

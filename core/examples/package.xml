@@ -5,7 +5,7 @@
   saw3Dconnexion Examples
   </description>
   <maintainer email="anton.deguet@jhu.edu">Anton Deguet</maintainer>
-  <license>cisst</license>
+  <license>MIT</license>
   <url>https://github.com/jhu-saw/saw3DConnexion</url>
 
   <build_depend>cisst</build_depend>
